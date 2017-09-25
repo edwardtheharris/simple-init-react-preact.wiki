@@ -12,6 +12,14 @@ It even loads a webpage.
 
 ## startPreact
 
+This also runs!
+
+![startPreact](img/startpreact.png)
+
+And it also loads a webpage.
+
+![startPreact Browser](img/startpreact-browser.png)
+
 ### Hey buddy!
 
 Look what I did.
