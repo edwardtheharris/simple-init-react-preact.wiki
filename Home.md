@@ -5,6 +5,10 @@ It runs!
 
 ![startReact](img/startreact.png)
 
+It even loads a webpage.
+
+![startReact Browser](img/startreact-browser.png)
+
 
 ## startPreact
 
